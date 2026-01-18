@@ -1,0 +1,35 @@
+@charset "utf-8";
+/* CSS Document */
+p { 
+	color:#340d54;
+	font:Berlin Sans FB Demi;
+	font-size: 18px;
+	line-height: 18px;
+	width: 600px;
+	background-color: #e0bdfc;
+	padding: 20px;
+ }
+ h1, h2 {
+	 color:#630073;
+	 font: Bahnschrift Condensed;
+	font-size:26px;
+ }
+ body {
+	 background-image: url(slike/pozadina.png);
+}
+a:link {
+	color:#340d54;
+	font-size: 14px;
+	line-height:18px;
+	background-color: #e0bdfc;
+	padding: 3px;
+	border: 1px solid #811491
+}
+a:hover {
+	color:#1e0830;
+	font-size: 14px;
+	line-height:18px;
+	background-color: #ac8dc4;
+	padding: 3px;
+	border: 1px solid #811491
+}
